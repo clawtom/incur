@@ -1,5 +1,12 @@
 # incur
 
+## 0.3.5
+
+### Patch Changes
+
+- 05d89f3: Fixed `resolvePackageRoot` failing with `ENOENT` when running from a Bun compiled binary.
+- 64295d2: Added unified command execution across CLI, HTTP, and MCP transports.
+
 ## 0.3.4
 
 ### Patch Changes
